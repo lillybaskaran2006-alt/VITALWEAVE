@@ -1,0 +1,382 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VITALWEAVE | NeuroCardio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>✦ VITALWEAVE</h2>
+                <p>NEUROCARDIO AI</p>
+            </div>
+
+            <div class="menu">
+                <p class="menu-title">MAIN MENU</p>
+
+                <a href="#" class="active">▦ Dashboard</a>
+                <a href="#patient">♙ Patient Profile</a>
+                <a href="#vitals">♡ Vital Signs</a>
+                <a href="#movement">⌁ Movement Analysis</a>
+                <a href="#insights">✧ AI Insights</a>
+                <a href="#alerts">⚑ Alerts</a>
+                <a href="#history">◷ History</a>
+            </div>
+
+            <div class="sidebar-footer">
+                <p>VITALWEAVE v1.0</p>
+                <small>Intelligent Care. Connected Life.</small>
+            </div>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- HEADER -->
+            <header class="topbar">
+                <div>
+                    <h1>Patient Monitoring</h1>
+                    <p>Welcome to your NeuroCardio dashboard</p>
+                </div>
+
+                <div class="system-status">
+                    <span class="status-dot"></span>
+                    Demo Monitoring
+                </div>
+            </header>
+
+<!-- PATIENT PROFILE -->
+<section class="patient-card" id="patient">
+
+    <div>
+        <p class="section-label">CURRENT PATIENT</p>
+        <h2>Patient Demo 001</h2>
+        <p>Neurological Monitoring Profile</p>
+    </div>
+
+    <div class="patient-details">
+        <span>Age: 65</span>
+        <span>Profile: Parkinson's Monitoring</span>
+        <span>ID: VW-001</span>
+        <span>Monitoring: Demo Active</span>
+        <span>System: VITALWEAVE NeuroCardio</span>
+    </div>
+
+</section>
+
+            <!-- VITAL SIGNS -->
+            <section id="vitals">
+
+                <div class="section-heading">
+                    <h2>Cardiovascular Overview</h2>
+                    <span>Demonstration Data</span>
+                </div>
+
+                <div class="vitals-grid">
+
+                    <div class="vital-card">
+                        <p>♡ Heart Rate</p>
+                        <h2 id="heartRate">78 <small>BPM</small></h2>
+                        <span class="normal">Demo reading</span>
+                    </div>
+
+                    <div class="vital-card">
+                        <p>⌁ Blood Pressure</p>
+                        <h2 id="bloodPressure">120/80</h2>
+                        <span class="normal">mmHg · Demo reading</span>
+                    </div>
+
+                    <div class="vital-card">
+                        <p>◉ Oxygen Level</p>
+                        <h2 id="oxygen">98 <small>%</small></h2>
+                        <span class="normal">Demo reading</span>
+                    </div>
+
+                    <div class="vital-card">
+                        <p>⌁ Pulse Rate</p>
+                        <h2 id="pulse">76 <small>BPM</small></h2>
+                        <span class="normal">Demo reading</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- MOVEMENT ANALYSIS -->
+            <section id="movement" class="content-panel">
+
+                <div class="section-heading">
+                    <h2>Neurological Movement Analysis</h2>
+                    <span>Demo Assessment</span>
+                </div>
+
+                <div class="movement-grid">
+
+                    <div class="movement-item">
+                        <p>Tremor Indicator</p>
+                        <h3>Moderate</h3>
+                    </div>
+
+                    <div class="movement-item">
+                        <p>Movement Stability</p>
+                        <h3>Good</h3>
+                    </div>
+
+                    <div class="movement-item">
+                        <p>Balance Indicator</p>
+                        <h3>Stable</h3>
+                    </div>
+
+                </div>
+
+            </section>
+
+<!-- MOVEMENT ASSESSMENT -->
+<section class="content-panel">
+    <div class="section-heading">
+        <h2>🧠 Movement Assessment</h2>
+        <span>Interactive Demo</span>
+    </div>
+
+    <p>Select a movement condition to view a demo assessment.</p>
+
+    <select id="movementSelect">
+        <option value="low">Low Tremor</option>
+        <option value="moderate">Moderate Tremor</option>
+        <option value="high">High Tremor</option>
+    </select>
+
+    <button id="movementAnalyzeBtn">
+        Analyse Movement
+    </button>
+
+    <p id="movementResult">
+        Waiting for movement assessment...
+    </p>
+</section>
+
+<!-- ORTHOSTATIC BP MONITORING -->
+<section id="orthostatic" class="content-panel">
+
+    <div class="section-heading">
+        <h2>🩺 Orthostatic BP Monitoring</h2>
+        <span>Posture Analysis</span>
+    </div>
+
+    <p class="section-description">
+        Monitoring blood pressure changes during posture transitions.
+    </p>
+
+    <div class="orthostatic-cards">
+
+        <div class="bp-card">
+            <h3>Sitting Position</h3>
+            <h2>120/80</h2>
+            <p>mmHg</p>
+        </div>
+
+        <div class="bp-card">
+            <h3>Standing Position</h3>
+            <h2>110/75</h2>
+            <p>mmHg</p>
+        </div>
+
+    </div>
+
+<div class="posture-control">
+    <h3>Posture-Based Monitoring</h3>
+
+    <select id="postureSelect">
+        <option value="sitting">Sitting Position</option>
+        <option value="standing">Standing Position</option>
+    </select>
+
+    <button id="postureAnalyzeBtn">Analyse Posture</button>
+
+    <p id="postureResult">Select a posture to view its demo reading.</p>
+</div>
+
+<div class="bp-chart">
+    <h3>Blood Pressure Comparison</h3>
+
+    <div class="chart-row">
+        <span>Sitting</span>
+        <div class="chart-track">
+            <div class="chart-fill sitting-fill"></div>
+        </div>
+        <strong>120/80</strong>
+    </div>
+
+    <div class="chart-row">
+        <span>Standing</span>
+        <div class="chart-track">
+            <div class="chart-fill standing-fill"></div>
+        </div>
+        <strong>110/75</strong>
+    </div>
+</div>
+
+    <div class="bp-observation">
+        <h3>AI Observation</h3>
+        <p>
+            A difference is observed between the illustrative
+            sitting and standing readings. Further monitoring
+            may be useful.
+        </p>
+    </div>
+
+    <p class="demo-note">
+        Demonstration data only. Not for clinical decision-making.
+    </p>
+
+</section>
+
+            <!-- AI INSIGHTS -->
+            <section id="insights" class="content-panel">
+
+                <div class="section-heading">
+                    <h2>✧ AI Intelligence Centre</h2>
+                    <span>Prototype</span>
+                </div>
+
+                <div class="ai-box">
+                    <h3>Personalised Patient Insights</h3>
+                    <p id="aiMessage">
+                        Waiting for demonstration analysis...
+                    </p>
+
+<div class="movement-grid">
+
+    <div class="movement-item">
+        <p>Neurological Observation</p>
+        <h3>Movement Pattern</h3>
+    </div>
+
+    <div class="movement-item">
+        <p>Cardiovascular Observation</p>
+        <h3>Vital Sign Changes</h3>
+    </div>
+
+    <div class="movement-item">
+        <p>Combined AI Insight</p>
+        <h3>Multimodal Analysis</h3>
+    </div>
+
+</div>
+
+                    <button id="analyzeBtn">Run AI Analysis</button>
+                </div>
+
+            </section>
+
+            <!-- ALERTS -->
+            <section id="alerts" class="content-panel">
+
+                <div class="section-heading">
+                    <h2>Safety Alerts</h2>
+                </div>
+
+                <div id="alertMessage" class="alert-box">
+                    No active demonstration alerts.
+                </div>
+
+<div class="movement-grid">
+
+    <div class="movement-item">
+        <p>Cardiovascular Alert</p>
+        <h3>BP Variation</h3>
+    </div>
+
+    <div class="movement-item">
+        <p>Neurological Alert</p>
+        <h3>Tremor Changes</h3>
+    </div>
+
+    <div class="movement-item">
+        <p>Combined Alert</p>
+        <h3>Pattern Observation</h3>
+    </div>
+
+</div>
+
+<p class="demo-note">
+    Alerts are illustrative and require clinical review.
+</p>
+
+
+            </section>
+
+<!-- PATIENT HISTORY -->
+<section class="content-panel" id="history">
+
+    <div class="section-heading">
+        <h2>📊 Patient Monitoring History</h2>
+        <span>Demo Records</span>
+    </div>
+
+    <p class="section-description">
+        Previous illustrative monitoring observations.
+    </p>
+
+    <div class="history-table">
+
+        <div class="history-row history-header">
+            <span>Session</span>
+            <span>Heart Rate</span>
+            <span>Blood Pressure</span>
+            <span>Movement</span>
+        </div>
+
+        <div class="history-row">
+            <span>Session 01</span>
+            <span>78 BPM</span>
+            <span>120/80</span>
+            <span>Stable</span>
+        </div>
+
+        <div class="history-row">
+            <span>Session 02</span>
+            <span>82 BPM</span>
+            <span>118/78</span>
+            <span>Moderate</span>
+        </div>
+
+        <div class="history-row">
+            <span>Session 03</span>
+            <span>88 BPM</span>
+            <span>125/82</span>
+            <span>Observe</span>
+        </div>
+
+    </div>
+
+    <p class="demo-note">
+        All records are simulated demonstration data.
+    </p>
+
+</section>
+
+            <!-- FOOTER -->
+            <footer>
+                <p>VITALWEAVE NeuroCardio | AI-Based Patient Monitoring Prototype</p>
+                <small>For demonstration only · Not for clinical decision-making</small>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
